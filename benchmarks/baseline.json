@@ -1,42 +1,34 @@
 {
-  "measuredAt": "2026-10-06",
-  "plugin": {
-    "commit": "ea2e01f36125b6867f373c0361ec0f4ecfab3421"
-  },
-  "demo": {
-    "commit": "3358df52936629826f4229849f778c32109c27b6"
-  },
+  "measuredAt": "2026-12-23",
+  "plugin": { "commit": "c8acd61104a4c6d40be39b9ab68a003f74a8cafd" },
+  "demo": { "commit": "8bb97e5cbca1c8e7c92988a27dbdf256b5dd4bd8" },
   "android": {
-    "releaseApkBytes": {
-      "with": 3987138,
-      "without": 3163043,
-      "added": 824095
-    },
+    "releaseApkBytes": { "with": 1528091, "without": 1118174, "added": 409917 },
     "coldStartMs": {
-      "with": 969,
-      "without": 851,
-      "added": 118,
-      "device": "Pixel_9_Pro emulator, headless with the host GPU, Android 17 (API 37), 16 KB pages",
+      "with": 477,
+      "without": 429,
+      "added": 48,
+      "device": "Pixel_10 emulator, headless with the host GPU, Android 17 (API 37), 4 KB pages",
       "runsMs": {
-        "with": [977, 898, 961, 987, 969],
-        "without": [851, 857, 858, 830, 816]
+        "with": [485, 495, 477, 442, 534, 434, 477, 455, 430],
+        "without": [419, 444, 402, 453, 413, 432, 429, 451, 398]
       }
     }
   },
   "ios": {
     "simulatorAppBytes": {
-      "with": 8452480,
-      "without": 5073070,
-      "added": 3379410
+      "with": 5766431,
+      "without": 3489308,
+      "added": 2277123
     },
     "coldStartMs": {
-      "with": 1060,
-      "without": 1104,
-      "added": -44,
-      "device": "iPhone 17 Pro simulator, iOS 26.5",
+      "with": 940,
+      "without": 910,
+      "added": 30,
+      "device": "iPhone 18 Pro simulator, iOS 27.0",
       "runsMs": {
-        "with": [2345, 1060, 1060, 1052, 1055],
-        "without": [1253, 1138, 1060, 1104, 1100]
+        "with": [1087, 922, 914, 997, 913, 891, 940, 959, 1237],
+        "without": [1120, 887, 910, 983, 949, 877, 879, 997, 901]
       }
     }
   }

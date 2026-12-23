@@ -2,7 +2,13 @@
 // Copies the demo app into a scratch directory as one of the two variants the baseline compares: `with` installs the plugin tarball, `without` removes the plugin with its Xcode phase and Gradle line.
 // Both variants keep the same screen, so only the plugin differs.
 import { execFileSync } from 'node:child_process';
-import { cpSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import {
+  appendFileSync,
+  cpSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs';
 import { join } from 'node:path';
 
 const [source, target, variant, tarball] = process.argv.slice(2);
@@ -36,13 +42,7 @@ const firstPaintMarker =
   "requestAnimationFrame(() => console.log('[baseline] first paint'));";
 const mainPath = join(target, 'src/main.ts');
 if (variant === 'with') {
-  writeFileSync(
-    mainPath,
-    readFileSync(mainPath, 'utf8').replace(
-      'void showState();',
-      `${firstPaintMarker}\nvoid showState();`,
-    ),
-  );
+  appendFileSync(mainPath, `${firstPaintMarker}\n`);
   run('npm', ['install', tarball, '--no-audit', '--no-fund']);
 } else {
   run('npm', [
