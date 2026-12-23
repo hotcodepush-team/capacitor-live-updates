@@ -30,8 +30,8 @@ Learn more at [hotcodepush.com/capacitor-live-updates](https://hotcodepush.com/c
 | ------ | ---------- | ------------ | ---------------------- |
 | 0.x    | 9, 8 and 7 | 15 and later | 6.0 (API 23) and later |
 
-Capacitor 9 itself needs iOS 16 and Android 8.0 (API 26).
-In an app on Swift Package Manager, `npx cap migrate` turns on Xcode's script sandbox, which blocks the build step. Set `ENABLE_USER_SCRIPT_SANDBOXING` to `NO` in the build settings of the app target.
+The iOS app must use Swift Package Manager. CocoaPods is not supported. An app on Capacitor 7 needs `@capacitor/cli` 7.6.7 or later.
+Capacitor 9 itself needs iOS 16 and Android 8.0 (API 26). Its `npx cap migrate` turns on Xcode's script sandbox, which blocks the build step. Set `ENABLE_USER_SCRIPT_SANDBOXING` to `NO` in the build settings of the app target.
 
 ## Demo
 

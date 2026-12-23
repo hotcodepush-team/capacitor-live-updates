@@ -4,7 +4,16 @@ This is a comprehensive list of the breaking changes introduced in the minor ver
 
 ## Versions
 
+- [Version 0.3.x](#version-03x)
 - [Version 0.2.x](#version-02x)
+
+## Version 0.3.x
+
+### CocoaPods is no longer supported
+
+The plugin installs through Swift Package Manager only. An iOS app on CocoaPods moves to Swift Package Manager before it updates the plugin. Start with `npx cap spm-migration-assistant` and follow [Capacitor's guide](https://capacitorjs.com/docs/ios/spm#using-our-migration-tool).
+
+An app on Capacitor 7 needs `@capacitor/cli` 7.6.7 or later.
 
 ## Version 0.2.x
 
