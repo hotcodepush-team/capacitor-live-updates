@@ -5,17 +5,14 @@ node_modules
 android/src/main/java/com/hotcodepush/capacitor/SdkVersion.kt
 ios/Sources/HotCodePushPlugin/SdkVersion.swift
 
-# The cores, downloaded by every build: the Maven repository of the Android core and the XCFramework
+# The Maven repository of the Android core, downloaded by every build
 android/libs
-ios/Frameworks
 
 # iOS
 .build
 .swiftpm
 DerivedData
 Package.resolved
-Pods
-Podfile.lock
 xcuserdata
 
 # Android
