@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.0](https://github.com/hotcodepush-team/capacitor-live-updates/compare/v0.2.0...v0.3.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* An iOS app on CocoaPods moves to Swift Package Manager before it updates the plugin. See BREAKING.md.
+
+### Features
+
+* drop CocoaPods support ([#68](https://github.com/hotcodepush-team/capacitor-live-updates/issues/68)) ([a4cfa2d](https://github.com/hotcodepush-team/capacitor-live-updates/commit/a4cfa2dc6e91e4618a7d923d2efb6719a66bb20d))
+* support Capacitor 9 ([#67](https://github.com/hotcodepush-team/capacitor-live-updates/issues/67)) ([7f27489](https://github.com/hotcodepush-team/capacitor-live-updates/commit/7f2748943a6f4ec346618de830510b57059d12f2))
+
 ## [0.2.0](https://github.com/hotcodepush-team/capacitor-live-updates/compare/v0.1.1...v0.2.0) (2026-11-08)
 
 
