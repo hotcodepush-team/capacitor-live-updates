@@ -238,6 +238,17 @@ describe.skipIf(process.platform !== 'darwin')('binary-create-xcode.sh', () => {
     expect(() => runScript()).toThrow(/\.xcode\.env/);
   });
 
+  it("should fail naming the build setting when Xcode's script sandbox is on", () => {
+    const nodeDirectoryPath = installNode('bin');
+
+    expect(() =>
+      runScript({
+        ENABLE_USER_SCRIPT_SANDBOXING: 'YES',
+        PATH: `${nodeDirectoryPath}:/usr/bin:/bin`,
+      }),
+    ).toThrow(/ENABLE_USER_SCRIPT_SANDBOXING/);
+  });
+
   function installNode(relativePath: string): string {
     const directoryPath = join(projectPath, relativePath);
     mkdirSync(directoryPath, { recursive: true });

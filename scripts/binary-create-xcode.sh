@@ -3,6 +3,12 @@
 # The phase holds a single line, so the logic lives here.
 set -e
 
+# Xcode's script sandbox hides the app's public directory from this phase. `cap migrate` to Capacitor 9 turns the sandbox on.
+if [ "$ENABLE_USER_SCRIPT_SANDBOXING" = "YES" ]; then
+  echo "error: HotCodePush cannot read the app's web build inside Xcode's script sandbox. Set ENABLE_USER_SCRIPT_SANDBOXING to NO in the build settings of the app target." >&2
+  exit 1
+fi
+
 # HOMEBREW_PREFIX overrides the default prefixes of Apple silicon and Intel Macs.
 homebrew_paths() {
   for HOMEBREW in ${HOMEBREW_PREFIX:-/opt/homebrew /usr/local}; do
